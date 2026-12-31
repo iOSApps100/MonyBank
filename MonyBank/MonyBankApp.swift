@@ -9,9 +9,10 @@ import SwiftUI
 
 @main
 struct MonyBankApp: App {
+    @StateObject private var homeViewModel = HomeViewModel(service: CustomerService())
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            HomeView(viewModel: homeViewModel)
         }
     }
 }
